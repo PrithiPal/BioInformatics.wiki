@@ -24,8 +24,6 @@ First line tells information for protein identification and the remainder of lin
 
 The standardized glyco data for indexed species can be found in online BASIC \(Basic Local Alignment Search Tool\) database.
 
-
-
 **Mouse publication**\(.pdf\): It lists all identified peptides and associated relevant variables in the study. The mouse publication forms the basis for the information employed for the analysis. This means all piece of peptide information encountered in later parts would be inherited from this single pdf publication. The significant characteristic of each peptide sequence \(one row in publication\) are as listed below:
 
 ·CDS ID and Worm pep ID : Technical protein identifiers
@@ -49,8 +47,4 @@ The standardized glyco data for indexed species can be found in online BASIC \(B
 Again the definitions of these biological variables are not in scope of consideration unless their applicability arises.
 
 Glyco FASTA file and Mouse publication becomes the starting resources for the data analysis. The primary objective is deriving loopstat files which attains special attentions due to the information it encloses.
-
-
-
-
 
