@@ -56,11 +56,11 @@ Glyco FASTA file and Mouse publication becomes the starting resources for the da
 
 The assurance of correctness and durability, each step of data manipulation is broken down in number of steps. Each step signifies milestone whose concrete definitions are determined through appropriate research and requires solving sets of problem statements before proceeding. For instance, first milestone or step may consist of omitting blank rows and convert to tab delimited text file. Afterwards sending the progressed files to Supervisor to receive critical feedback and readjust the methodology accordingly in case of inconsistent calculations/formatting witnessed. Below are the steps or milestone established:
 
-**1.T**he pdf version of mouse publication is converted and dispersed into 34 different excel Sheets. The original intentions was to obtain files in text file format. The arousal of formatting error during conversion from pdf needs to be first corrected in excel Sheets. Excel is used to correct the inconsistent formatting which included overlapping of column entries into adjacent row proteins data. After the assurance of correction, excel sheet is converted back to 34 discrete text files\(from 34 pages pdf\).
+1**.**The pdf version of mouse publication is converted and dispersed into 34 different excel Sheets. The original intentions was to obtain files in text file format. The arousal of formatting error during conversion from pdf needs to be first corrected in excel Sheets. Excel is used to correct the inconsistent formatting which included overlapping of column entries into adjacent row proteins data. After the assurance of correction, excel sheet is converted back to 34 discrete text files\(from 34 pages pdf\)
 
 2. Now, the extraction of certain columns from corresponding text file is done. The reason for it would be clear in later steps where the extracted information for each protein identifier is utilized. The format is
 
-&gt;&gt; \(format\) &lt;Identifier&gt;&lt;before residual&gt;.&lt;peptide sequence&gt;.&lt;after residual&gt;&lt;peptide start\(from\)&gt;&lt;peptide end\(to\)&gt;&lt;no of potential sites&gt;&lt;first site position&gt;&lt;second site position&gt;.
+> &lt;Identifier&gt;&lt;before residual&gt;.&lt;peptide sequence&gt;.&lt;after residual&gt;&lt;peptide start\(from\)&gt;&lt;peptide end\(to\)&gt;&lt;no of potential sites&gt;&lt;first site position&gt;&lt;second site position&gt;.
 
 Prepare\_residual\_file.py provides the means for this particular extraction. Basically it accepts mouse publication text files and save the extracted columns in file
 
