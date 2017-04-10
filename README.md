@@ -18,9 +18,19 @@ In beginning, the **publication** summarizing identified peptide of mouse specie
 
 #### **Glyco protein \(.**FASTA**\)**
 
-This file uses special format to list the significant properties of glycol proteins. The FASTA format is as below:
+This file uses special format to list the significant properties of glyco proteins. The FASTA format is as below:
 
-&lt;---example of protein entry from glyco fasta file---&gt;
+> &gt;sp\|P31946\|1433B\_HUMAN 14-3-3 protein beta/alpha OS=Homo sapiens GN=YWHAB PE=1 SV=3
+>
+> MTMDKSELVQKAKLAEQAERYDDMAAAMKAVTEQGHELSNEERNLLSVAYKNVVGARRSS
+>
+> WRVISSIEQKTERNEKKQQMGKEYREKIEAELQDICNDVLELLDKYLIPNATQPESKVFY
+>
+> LKMKGDYFRYLSEVASGDNKQTTVSNSQQAYQEAFEISKKEMQPTHPIRLGLALNFSVFY
+>
+> YEILNSPEKACSLAKTAFDEAIAELDTLNEESYKDSTLIMQLLRDNLTLWTSENQGDEGD
+>
+> AGEGEN
 
 First line tells information for protein identification and the remainder of lines depicts protein sequence.
 
@@ -28,7 +38,7 @@ The standardized glyco data for indexed species can be found in online BASIC \(B
 
 #### **Mouse publication**\(.pdf\)
 
- It lists all identified peptides and associated relevant variables in the study. The mouse publication forms the basis for the information employed for the analysis. This means all piece of peptide information encountered in later parts would be inherited from this single pdf publication. The significant characteristic of each peptide sequence \(one row in publication\) are as listed below:
+It lists all identified peptides and associated relevant variables in the study. The mouse publication forms the basis for the information employed for the analysis. This means all piece of peptide information encountered in later parts would be inherited from this single pdf publication. The significant characteristic of each peptide sequence \(one row in publication\) are as listed below:
 
 * CDS ID and Worm pep ID : Technical protein identifiers
 * Protein description : description of protein
@@ -46,15 +56,15 @@ Glyco FASTA file and Mouse publication becomes the starting resources for the da
 
 #### **Find\_glyco\_pep**\(.cpp\)
 
- This C++ program finds the occurring sequence$$NX(!P)S|T$$ where first character is N, second is anything except P and last is either S or T. The FASTA sequence is used as search source and all instances with respective positions of above combinations are reported.
+This C++ program finds the occurring sequence$$NX(!P)S|T$$ where first character is N, second is anything except P and last is either S or T. The FASTA sequence is used as search source and all instances with respective positions of above combinations are reported.
 
-` Usage : ./find_glyco_pep - -fasta=[FASTA FILE] - -human=[peptide file]`
+`Usage : ./find_glyco_pep - -fasta=[FASTA FILE] - -human=[peptide file]`
 
 ## **Instructions**
 
 The assurance of correctness and durability, each step of data manipulation is broken down in number of steps. Each step signifies milestone whose concrete definitions are determined through appropriate research and requires solving sets of problem statements before proceeding. For instance, first milestone or step may consist of omitting blank rows and convert to tab delimited text file. Afterwards sending the progressed files to Supervisor to receive critical feedback and readjust the methodology accordingly in case of inconsistent calculations/formatting witnessed. Below are the steps or milestone established.
 
-* The pdf version of mouse publication is converted and dispersed into 34 different excel Sheets. The original intentions was to obtain files in text file format. The arousal of formatting error during conversion from pdf needs to be first corrected in excel Sheets. Excel is used to correct the inconsistent formatting which included overlapping of column entries into adjacent row proteins data. After the assurance of correction, excel sheet is converted back to 34 discrete text files\(from 34 pages pdf\) 
+* The pdf version of mouse publication is converted and dispersed into 34 different excel Sheets. The original intentions was to obtain files in text file format. The arousal of formatting error during conversion from pdf needs to be first corrected in excel Sheets. Excel is used to correct the inconsistent formatting which included overlapping of column entries into adjacent row proteins data. After the assurance of correction, excel sheet is converted back to 34 discrete text files\(from 34 pages pdf\)
 
 * Now, the extraction of certain columns from corresponding text file is done. The reason for it would be clear in later steps where the extracted information for each protein identifier is utilized. The format is
 
