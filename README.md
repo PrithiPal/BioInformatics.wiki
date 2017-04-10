@@ -56,7 +56,9 @@ Glyco FASTA file and Mouse publication becomes the starting resources for the da
 
 The assurance of correctness and durability, each step of data manipulation is broken down in number of steps. Each step signifies milestone whose concrete definitions are determined through appropriate research and requires solving sets of problem statements before proceeding. For instance, first milestone or step may consist of omitting blank rows and convert to tab delimited text file. Afterwards sending the progressed files to Supervisor to receive critical feedback and readjust the methodology accordingly in case of inconsistent calculations/formatting witnessed. Below are the steps or milestone established:
 
-1**.**The pdf version of mouse publication is converted and dispersed into 34 different excel Sheets. The original intentions was to obtain files in text file format. The arousal of formatting error during conversion from pdf needs to be first corrected in excel Sheets. Excel is used to correct the inconsistent formatting which included overlapping of column entries into adjacent row proteins data. After the assurance of correction, excel sheet is converted back to 34 discrete text files\(from 34 pages pdf
+1**.**The pdf version of mouse publication is converted and dispersed into 34 different excel Sheets. The original intentions was to obtain files in text file format. The arousal of formatting error during conversion from pdf needs to be first corrected in excel Sheets. Excel is used to correct the inconsistent formatting which included overlapping of column entries into adjacent row proteins data. After the assurance of correction, excel sheet is converted back to 34 discrete text files\(from 34 pages pdf\)
+
+
 
 2. Now, the extraction of certain columns from corresponding text file is done. The reason for it would be clear in later steps where the extracted information for each protein identifier is utilized. The format is
 
@@ -66,17 +68,21 @@ Prepare\_residual\_file.py provides the means for this particular extraction. Ba
 
 > &lt;input file&gt;\_before\_hash.txt
 
+
+
 3 The peptide sequence possess two variables; peptide start and peptide end index which locates sequence’s position within overall protein sequence in FASTA file. Each peptide sequence have one or two glycoanalysis sites and the next step includes insertion of hash \(“\#”\) character in sequence at identified glycoanalysis sites. This functionality is achieved by place\_hash.py which accepts before\_hash text files. The insertion is determined through below calculation :
 
 
 $$
 {i_1 = p_{from} - g_{1} + 3 ; i_2 = p_{from} - g_{2} + 4}
 $$
+
+
 where $$i_{1}, i_{2}$$ are index for hash insert ,  $$g_{1} , g_{2}$$ are index or glyco. sites and $$p_{from}$$ peptide position \(start\)
 
-
-
 Output is &lt;input file&gt;\)\_after\_hash.txt
+
+
 
 4 To enhance the format, the removal of secondary identifier such as “CE22235” from “Y49E10.20 CE22235 ” is recommended because it adds one more column and causes inconsistency. The correct\_identifier.py will accept any \_after\_hash files and outputs entries less than secondary identifier.
 
