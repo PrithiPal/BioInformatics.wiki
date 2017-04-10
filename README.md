@@ -58,7 +58,7 @@ Glyco FASTA file and Mouse publication becomes the starting resources for the da
 
 This C++ program finds the occurring sequence$$NX(!P)S|T$$ where first character is N, second is anything except P and last is either S or T. The FASTA sequence is used as search source and all instances with respective positions of above combinations are reported.
 
-`Usage : ./find_glyco_pep - -fasta=[FASTA FILE] - -human=[peptide file]`
+`Usage : ./find_glyco_pep - -fasta=[FASTA FILE] - -human=[PEPTIDE FILE]`
 
 ## **Instructions**
 
@@ -96,7 +96,13 @@ where $$i_{1}, i_{2}$$ are index for hash insert ,  $$g_{1} , g_{2}$$ are index 
 
 * The final output file is named with prefix “uniq” for reader convenience and can be renamed. After that, find\_glyco\_pep.cpp helps extract the position of all occurring expression $$NX(!P)S|T$$ in fasta file. The input are FASTA and \_after\_hash file.
 
-> &gt;&gt; \(Output\) peptide file \(FORMAT : &lt;protein identifier&gt;&lt;List of found NX\(!P\)S\|T&gt;\)
+> &gt;&gt; peptide.txt \(FORMAT : &lt;protein identifier&gt;&lt;List of found NX\(!P\)S\|T&gt;\)
+
+
+
+
+
+
 
 
 
