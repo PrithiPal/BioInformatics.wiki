@@ -14,11 +14,11 @@ The scope of intended explanation leaves the technical aspects entailing the res
 
 ## **Contextual Information**
 
-In beginning, the **publication** summarizing identified peptide of mouse species \(mouse publication\) **and** glyco FASTA file for mouse was **provided**.
+In beginning, the **publication** summarizing identified peptide of mouse species \(mouse publication\) and glyco FASTA file for mouse was **provided**. Afterwards _find\_glyco\_pep.cpp _was written by previous research students whose understanding is key to associate with research findings. 
 
 #### **Glyco protein \(.**FASTA**\)**
 
-This file uses special format to list the significant properties of glyco proteins. The FASTA format is as below:
+This file uses special format to list the significant properties of glyco proteins. The FASTA format is as below signifies information pertaining to one protein :
 
 > &gt;sp\|P31946\|1433B\_HUMAN 14-3-3 protein beta/alpha OS=Homo sapiens GN=YWHAB PE=1 SV=3
 >
@@ -32,7 +32,7 @@ This file uses special format to list the significant properties of glyco protei
 >
 > AGEGEN
 
-First line tells information for protein identification and the remainder of lines depicts protein sequence. The standardized glyco data for indexed species can be found in online BASIC \(Basic Local Alignment Search Tool\) database.
+First line tells information for protein identification and then the remainder of lines depicts protein sequence. The standardized glyco data for indexed species can be found in online BASIC \(Basic Local Alignment Search Tool\) database. 
 
 #### **Mouse publication**\(.pdf\)
 
@@ -56,7 +56,7 @@ Glyco FASTA file and Mouse publication becomes the starting resources for the da
 
 This C++ program finds the occurring sequence$$NX(!P)S|T$$ where first character is N, second is anything except P and last is either S or T. The FASTA sequence is used as search source and all instances with respective positions of above combinations are reported.
 
-`Usage : ./find_glyco_pep - -fasta=[FASTA FILE] - -human=[PEPTIDE FILE]`
+`Usage : ./find_glyco_pep --fasta=[FASTA FILE] --human=[PEPTIDE FILE]`
 
 ## **Instructions**
 
