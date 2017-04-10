@@ -56,13 +56,7 @@ Glyco FASTA file and Mouse publication becomes the starting resources for the da
 
 The assurance of correctness and durability, each step of data manipulation is broken down in number of steps. Each step signifies milestone whose concrete definitions are determined through appropriate research and requires solving sets of problem statements before proceeding. For instance, first milestone or step may consist of omitting blank rows and convert to tab delimited text file. Afterwards sending the progressed files to Supervisor to receive critical feedback and readjust the methodology accordingly in case of inconsistent calculations/formatting witnessed. Below are the steps or milestone established:
 
--1. Refering to desktop/20161012/worm\_test directory, peptide files folder contains the splitted information about the peptide proteins\(34 files\).
-
 **1.T**he pdf version of mouse publication is converted and dispersed into 34 different excel Sheets. The original intentions was to obtain files in text file format. The arousal of formatting error during conversion from pdf needs to be first corrected in excel Sheets. Excel is used to correct the inconsistent formatting which included overlapping of column entries into adjacent row proteins data. After the assurance of correction, excel sheet is converted back to 34 discrete text files\(from 34 pages pdf\).
-
-peptide files \(pdf\) ----&gt; peptide files xl \(excel format\) --after correction --&gt; txt\_files
-
-1. The txt\_files contains the files \(fi.txt for i=\(1..34\)\) which are the .txt versions for the s1 worm publication. So, the format.txt file tells the format for each file \(usually identifier = 1; before residual = 6; sequence = 7; after residual = 9\)
 
 2. Now, the extraction of certain columns from corresponding text file is done. The reason for it would be clear in later steps where the extracted information for each protein identifier is utilized. The format is
 
@@ -88,7 +82,7 @@ Output is &lt;input file&gt;\)\_after\_hash.txt
 
 Output is &lt;input file&gt;\_only\_first.txt
 
-1. To remove complete duplicated entries and sort accordingly, write the bash script:
+5. To remove complete duplicated entries and sort accordingly, write the bash script:
 
 &gt;&gt;\(bash code\)
 
