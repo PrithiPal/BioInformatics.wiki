@@ -48,27 +48,23 @@ Again the definitions of these biological variables are not in scope of consider
 
 Glyco FASTA file and Mouse publication becomes the starting resources for the data analysis. The primary objective is deriving loopstat files which attains special attentions due to the information it encloses.
 
+**Find\_glyco\_pep**\(.cpp\): This C++ program finds the occurring sequence![](file:///C:/Users/pprithip/AppData/Local/Temp/msohtmlclip1/01/clip_image002.png)where first character is N, second is anything except P and last is either S or T. The FASTA sequence is used as search source and all instances with respective positions of above combinations are reported.
+
+&gt;&gt; \(Usage\) Usage : ./find\_glyco\_pep - -fasta=\[FASTA FILE\] - -human=\[peptide file\]
+
 ## **Instructions**
 
 The assurance of correctness and durability, each step of data manipulation is broken down in number of steps. Each step signifies milestone whose concrete definitions are determined through appropriate research and requires solving sets of problem statements before proceeding. For instance, first milestone or step may consist of omitting blank rows and convert to tab delimited text file. Afterwards sending the progressed files to Supervisor to receive critical feedback and readjust the methodology accordingly in case of inconsistent calculations/formatting witnessed. Below are the steps or milestone established:
 
-
-
 -1. Refering to desktop/20161012/worm\_test directory, peptide files folder contains the splitted information about the peptide proteins\(34 files\).
-
-
-
-
 
 **1.T**he pdf version of mouse publication is converted and dispersed into 34 different excel Sheets. The original intentions was to obtain files in text file format. The arousal of formatting error during conversion from pdf needs to be first corrected in excel Sheets. Excel is used to correct the inconsistent formatting which included overlapping of column entries into adjacent row proteins data. After the assurance of correction, excel sheet is converted back to 34 discrete text files\(from 34 pages pdf\).
 
 peptide files \(pdf\) ----&gt; peptide files xl \(excel format\) --after correction --&gt; txt\_files
 
-
-
 1. The txt\_files contains the files \(fi.txt for i=\(1..34\)\) which are the .txt versions for the s1 worm publication. So, the format.txt file tells the format for each file \(usually identifier = 1; before residual = 6; sequence = 7; after residual = 9\)
 
-2. Now, the extraction of certain columns from corresponding text file is done. The reason for it would be clear in later steps where the extracted information for each protein identifier is utilized. The format is 
+2. Now, the extraction of certain columns from corresponding text file is done. The reason for it would be clear in later steps where the extracted information for each protein identifier is utilized. The format is
 
 &gt;&gt; \(format\) &lt;Identifier&gt;&lt;before residual&gt;.&lt;peptide sequence&gt;.&lt;after residual&gt;&lt;peptide start\(from\)&gt;&lt;peptide end\(to\)&gt;&lt;no of potential sites&gt;&lt;first site position&gt;&lt;second site position&gt;.
 
@@ -88,29 +84,17 @@ Prepare\_residual\_file.py provides the means for this particular extraction. Ba
 
 Output is &lt;input file&gt;\)\_after\_hash.txt
 
-
-
-4 To enhance the format, the removal of secondary identifier such as “CE22235” from “Y49E10.20 CE22235 ” is recommended because it adds one more column and causes inconsistency. The correct\_identifier.py will accept any \_after\_hash files and outputs entries less than secondary identifier. 
+4 To enhance the format, the removal of secondary identifier such as “CE22235” from “Y49E10.20 CE22235 ” is recommended because it adds one more column and causes inconsistency. The correct\_identifier.py will accept any \_after\_hash files and outputs entries less than secondary identifier.
 
 Output is &lt;input file&gt;\_only\_first.txt
 
-
-
-5. To remove complete duplicated entries and sort accordingly, write the bash script:
+1. To remove complete duplicated entries and sort accordingly, write the bash script:
 
 &gt;&gt;\(bash code\)
 
- cat f\_worm.txt\_after\_hash\_only\_first.txt \| uniq \| sort &gt; f\_worm\_uniq\_after\_hash\_only\_first.txt
+cat f\_worm.txt\_after\_hash\_only\_first.txt \| uniq \| sort &gt; f\_worm\_uniq\_after\_hash\_only\_first.txt
 
 The final output file is named with prefix “uniq” for reader convenience and can be renamed. After that, find\_glyco\_pep.cpp helps extract the position of all occurring expression![](file:///C:/Users/pprithip/AppData/Local/Temp/msohtmlclip1/01/clip_image008.png)in fasta file. The input are FASTA and \_after\_hash file.
 
 &gt;&gt; \(Output\) peptide file \(FORMAT : &lt;protein identifier&gt;&lt;List of found![](file:///C:/Users/pprithip/AppData/Local/Temp/msohtmlclip1/01/clip_image008.png)&gt;\)
-
-
-
-
-
-
-
-
 
