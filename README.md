@@ -32,9 +32,7 @@ This file uses special format to list the significant properties of glyco protei
 >
 > AGEGEN
 
-First line tells information for protein identification and the remainder of lines depicts protein sequence.
-
-The standardized glyco data for indexed species can be found in online BASIC \(Basic Local Alignment Search Tool\) database.
+First line tells information for protein identification and the remainder of lines depicts protein sequence. The standardized glyco data for indexed species can be found in online BASIC \(Basic Local Alignment Search Tool\) database.
 
 #### **Mouse publication**\(.pdf\)
 
@@ -62,7 +60,7 @@ This C++ program finds the occurring sequence$$NX(!P)S|T$$ where first character
 
 ## **Instructions**
 
-The assurance of correctness and durability, each step of data manipulation is broken down in number of steps. Each step signifies milestone whose concrete definitions are determined through appropriate research and requires solving sets of problem statements before proceeding. For instance, first milestone or step may consist of omitting blank rows and convert to tab delimited text file. Afterwards sending the progressed files to Supervisor to receive critical feedback and readjust the methodology accordingly in case of inconsistent calculations/formatting witnessed. Below are the steps or milestone established.
+* The assurance of correctness and durability, each step of data manipulation is broken down in number of steps. Each step signifies milestone whose concrete definitions are determined through appropriate research and requires solving sets of problem statements before proceeding. For instance, first milestone or step may consist of omitting blank rows and convert to tab delimited text file. Afterwards sending the progressed files to Supervisor to receive critical feedback and readjust the methodology accordingly in case of inconsistent calculations/formatting witnessed. 
 
 * The pdf version of mouse publication is converted and dispersed into 34 different excel Sheets. The original intentions was to obtain files in text file format. The arousal of formatting error during conversion from pdf needs to be first corrected in excel Sheets. Excel is used to correct the inconsistent formatting which included overlapping of column entries into adjacent row proteins data. After the assurance of correction, excel sheet is converted back to 34 discrete text files\(from 34 pages pdf\)
 
@@ -108,7 +106,7 @@ Please feel independent to contribute the source code in order to achieve effcie
 
 ## Citations/References
 
-\[1\].[ Sun lab Research Page](http://www.sfu.ca/chemistry/groups/bingyun_sun/research.html)
+\[1\].[Sun lab Research Page](http://www.sfu.ca/chemistry/groups/bingyun_sun/research.html)
 
 \[2\].[Gitbook.com](/www.gitbook.com) used for documentation
 
